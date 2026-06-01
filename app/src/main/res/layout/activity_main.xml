@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D0D0F"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- ── HEADER ── -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⚡ Secure Storage"
+            android:textColor="#00E5FF"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.08"
+            android:paddingBottom="4dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gestion sécurisée des données"
+            android:textColor="#5A5A7A"
+            android:textSize="13sp"
+            android:paddingBottom="24dp" />
+
+        <!-- ── CARD : IDENTITÉ ── -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="IDENTITÉ"
+                android:textColor="#00E5FF"
+                android:textSize="11sp"
+                android:letterSpacing="0.15"
+                android:paddingBottom="10dp" />
+
+            <EditText
+                android:id="@+id/etName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Nom d'utilisateur"
+                android:textColorHint="#444466"
+                android:textColor="#E0E0FF"
+                android:textSize="15sp"
+                android:background="@drawable/input_bg"
+                android:padding="12dp"
+                android:layout_marginBottom="10dp" />
+
+            <Spinner
+                android:id="@+id/spLang"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/input_bg"
+                android:padding="4dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingTop="12dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Thème sombre"
+                    android:textColor="#A0A0C0"
+                    android:textSize="14sp" />
+
+                <Switch
+                    android:id="@+id/swDark"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:thumbTint="#00E5FF"
+                    android:trackTint="#1A2A2A" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ── CARD : TOKEN ── -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TOKEN CHIFFRÉ"
+                android:textColor="#00E5FF"
+                android:textSize="11sp"
+                android:letterSpacing="0.15"
+                android:paddingBottom="10dp" />
+
+            <EditText
+                android:id="@+id/etToken"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="API Token (AES-256)"
+                android:textColorHint="#444466"
+                android:textColor="#E0E0FF"
+                android:textSize="15sp"
+                android:inputType="textPassword"
+                android:background="@drawable/input_bg"
+                android:padding="12dp" />
+        </LinearLayout>
+
+        <!-- ── CARD : ACTIONS PREFS ── -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PRÉFÉRENCES"
+                android:textColor="#00E5FF"
+                android:textSize="11sp"
+                android:letterSpacing="0.15"
+                android:paddingBottom="10dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnSavePrefs"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="6dp"
+                    android:text="Sauvegarder"
+                    android:textColor="#0D0D0F"
+                    android:textSize="13sp"
+                    android:backgroundTint="#00E5FF" />
+
+                <Button
+                    android:id="@+id/btnLoadPrefs"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="6dp"
+                    android:text="Restaurer"
+                    android:textColor="#00E5FF"
+                    android:textSize="13sp"
+                    android:backgroundTint="#0A1A1A" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ── CARD : ACTIONS JSON ── -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="FICHIERS JSON"
+                android:textColor="#00E5FF"
+                android:textSize="11sp"
+                android:letterSpacing="0.15"
+                android:paddingBottom="10dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnSaveJson"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="6dp"
+                    android:text="⬆ Exporter"
+                    android:textColor="#0D0D0F"
+                    android:textSize="13sp"
+                    android:backgroundTint="#00E5FF" />
+
+                <Button
+                    android:id="@+id/btnLoadJson"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="6dp"
+                    android:text="⬇ Importer"
+                    android:textColor="#00E5FF"
+                    android:textSize="13sp"
+                    android:backgroundTint="#0A1A1A" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ── BOUTON EFFACER ── -->
+        <Button
+            android:id="@+id/btnClear"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="16dp"
+            android:text="Tout effacer"
+            android:textColor="#FF4444"
+            android:textSize="14sp"
+            android:backgroundTint="#1A0A0A" />
+
+        <!-- ── OUTPUT ── -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RÉSULTAT"
+                android:textColor="#00E5FF"
+                android:textSize="11sp"
+                android:letterSpacing="0.15"
+                android:paddingBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvResult"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="En attente d'une action…"
+                android:textColor="#8888AA"
+                android:textSize="14sp"
+                android:lineSpacingMultiplier="1.5"
+                android:fontFamily="monospace" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
